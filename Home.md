@@ -63,6 +63,6 @@ Done - задача выполнена и протестирована.
 
 # Архитектура приложения
 
-TODO
+![](https://github.com/Heliconter/text-from-image/raw/fcc6e18eacdb1ac134eac3da6b1cefc3e4b57169/architecture.png)
 
 
