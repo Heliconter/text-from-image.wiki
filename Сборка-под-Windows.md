@@ -10,9 +10,9 @@ pip install pytesseract (https://pypi.org/project/pytesseract/)
 PyQt5 5.12.2   
 pip install PyQt5 (https://pypi.org/project/PyQt5/)
 ## 
-* Шаг 3 - Установка pyinstaller для сборки исполняемого файла .exe
+* Шаг 3 - Установка pyinstaller для сборки исполняемого файла .exe  
 pip install pyinstaller
 ## 
-* Шаг 4 - Запустить команду для сборки файла .exe в директории проекта
+* Шаг 4 - Запустить команду для сборки файла .exe в директории проекта  
 pyinstaller -F main.py
 
