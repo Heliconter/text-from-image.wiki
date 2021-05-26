@@ -1,4 +1,4 @@
-# Шаги
+# Шаги по сборке
 * Шаг 1 - Установка Tesseract OCR
 https://tesseract-ocr.github.io/tessdoc/Downloads.html
 * Шаг 2 - Установка необходимых python библиотек (PIL, pytesseract, PyQt5)  
