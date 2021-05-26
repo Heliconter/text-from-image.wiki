@@ -15,5 +15,6 @@ pip install PyQt5
 pip install pyinstaller
 ```
 * Шаг 4 - Запустить команду для сборки файла .exe в директории проекта  
+```
 pyinstaller -F main.py
-
+```
