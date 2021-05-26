@@ -13,3 +13,10 @@ pip install pyinstaller
 * Шаг 4 - Запустить команду для сборки файла .exe в директории проекта  
 pyinstaller -F main.py
 
+1. ol
+  1. ol
+    1. ol
+      1. ol
+2. ol
+2. ol - всё равно 3
+
