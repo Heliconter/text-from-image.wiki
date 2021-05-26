@@ -11,7 +11,9 @@ pip install pytesseract
 pip install PyQt5
 ```
 * Шаг 3 - Установка pyinstaller для сборки исполняемого файла .exe  
-```pip install pyinstaller```
+```
+pip install pyinstaller
+```
 * Шаг 4 - Запустить команду для сборки файла .exe в директории проекта  
 pyinstaller -F main.py
 
