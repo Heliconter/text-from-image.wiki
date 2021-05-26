@@ -2,7 +2,7 @@
 * Шаг 1 - Установка Tesseract OCR
 https://tesseract-ocr.github.io/tessdoc/Downloads.html
 * Шаг 2 - Установка необходимых python библиотек (PIL, pytesseract, PyQt5)  
-### Pillow 8.2.0  
+Pillow 8.2.0  
 pip install pil (https://pypi.org/project/Pillow/)  
 Pytesseract 0.3.7  
 pip install pytesseract (https://pypi.org/project/pytesseract/)   
