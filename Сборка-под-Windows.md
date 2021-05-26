@@ -6,7 +6,7 @@ https://tesseract-ocr.github.io/tessdoc/Downloads.html
 Pillow 8.2.0  
 pip install pil (https://pypi.org/project/Pillow/)  
 pytesseract 0.3.7  
-pip install pytesseract (https://pypi.org/project/pytesseract/) 
+pip install pytesseract (https://pypi.org/project/pytesseract/)   
 PyQt5 5.12.2   
 pip install PyQt5 (https://pypi.org/project/PyQt5/)
 ## 
